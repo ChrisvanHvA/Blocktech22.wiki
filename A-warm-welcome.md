@@ -1,5 +1,5 @@
 Welcome to the official wiki of:
-# ** Datebattle!
+#  Datebattle!
 
 
 In this wiki you will find all the information about the development process, the applications I used
