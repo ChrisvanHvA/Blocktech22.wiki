@@ -1,5 +1,5 @@
 # introduction
-[Intro - home](https://github.com/ChrisvanHvA/Blocktech22/wiki/A-warm-welcome)
+* [Intro - home](https://github.com/ChrisvanHvA/Blocktech22/wiki/A-warm-welcome)
 * [Job stories](https://github.com/ChrisvanHvA/Blocktech22/wiki/Job-stories)
 # development
 * [Ideas & Concept](https://github.com/ChrisvanHvA/Blocktech22/wiki/A-warm-welcome)
