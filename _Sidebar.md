@@ -7,6 +7,6 @@
 
 * [Linters formatters](https://github.com/ChrisvanHvA/Blocktech22/wiki/Linters---formatting)
 # applications
-* [MongoDB](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [MongoDB](https://github.com/ChrisvanHvA/Blocktech22/wiki/MongoDB)
 * [Heroku](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
 * [Gem](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
